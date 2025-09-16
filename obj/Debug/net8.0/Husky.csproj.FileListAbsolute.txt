@@ -1,0 +1,14 @@
+C:\Users\kunal.chawla\Husky\bin\Debug\net8.0\Husky.exe
+C:\Users\kunal.chawla\Husky\bin\Debug\net8.0\Husky.deps.json
+C:\Users\kunal.chawla\Husky\bin\Debug\net8.0\Husky.runtimeconfig.json
+C:\Users\kunal.chawla\Husky\bin\Debug\net8.0\Husky.dll
+C:\Users\kunal.chawla\Husky\bin\Debug\net8.0\Husky.pdb
+C:\Users\kunal.chawla\Husky\obj\Debug\net8.0\Husky.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunal.chawla\Husky\obj\Debug\net8.0\Husky.AssemblyInfoInputs.cache
+C:\Users\kunal.chawla\Husky\obj\Debug\net8.0\Husky.AssemblyInfo.cs
+C:\Users\kunal.chawla\Husky\obj\Debug\net8.0\Husky.csproj.CoreCompileInputs.cache
+C:\Users\kunal.chawla\Husky\obj\Debug\net8.0\Husky.dll
+C:\Users\kunal.chawla\Husky\obj\Debug\net8.0\refint\Husky.dll
+C:\Users\kunal.chawla\Husky\obj\Debug\net8.0\Husky.pdb
+C:\Users\kunal.chawla\Husky\obj\Debug\net8.0\Husky.genruntimeconfig.cache
+C:\Users\kunal.chawla\Husky\obj\Debug\net8.0\ref\Husky.dll
